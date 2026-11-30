@@ -1,0 +1,51 @@
+# US Trend Radar — Search Engine & AI Answer Engine Crawler Policy
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /saved.html
+Disallow: /data/drafts.json
+
+# Explicitly welcome reputable AI search and citation crawlers on public pages
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /admin/
+Disallow: /saved.html
+Disallow: /data/drafts.json
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /admin/
+Disallow: /saved.html
+Disallow: /data/drafts.json
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /admin/
+Disallow: /saved.html
+Disallow: /data/drafts.json
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /admin/
+Disallow: /saved.html
+Disallow: /data/drafts.json
+
+User-agent: anthropic-ai
+Allow: /
+Disallow: /admin/
+Disallow: /saved.html
+Disallow: /data/drafts.json
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /admin/
+Disallow: /saved.html
+Disallow: /data/drafts.json
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /admin/
+Disallow: /saved.html
+Disallow: /data/drafts.json
+
+Sitemap: https://ustrend.netlify.app/sitemap.xml

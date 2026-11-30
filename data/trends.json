@@ -1,0 +1,100 @@
+{
+  "lastUpdated": "2026-11-29T10:00:00-05:00",
+  "disclaimer": "US Trend Radar never invents search volume numbers or popularity scores. External trend feeds link directly to official U.S. public data portals and institutional blogs; editorial picks are clearly separated below.",
+  "officialTrendSources": [
+    {
+      "id": "google-trends-us",
+      "topic": "Google Trends — United States Daily & Real-Time Feeds",
+      "category": "USA Trending",
+      "sourceName": "Google Trends (US)",
+      "sourceUrl": "https://trends.google.com/trending?geo=US",
+      "kind": "Live External Feed",
+      "note": "Official Google public dashboard showing real-time U.S. search interest spikes without third-party score fabrication.",
+      "checkedAt": "2026-11-29T09:45:00-05:00"
+    },
+    {
+      "id": "google-news-us-tech",
+      "topic": "Google News — U.S. Technology & Business Coverage",
+      "category": "Technology",
+      "sourceName": "Google News (US)",
+      "sourceUrl": "https://news.google.com/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRGRqTVhZU0FtVnVHZ0pWVXlnQVAB?hl=en-US&gl=US&ceid=US%3Aen",
+      "kind": "Live External Feed",
+      "note": "Aggregated U.S. technology headlines from verified national and trade publications.",
+      "checkedAt": "2026-11-29T09:45:00-05:00"
+    },
+    {
+      "id": "nist-ai-standards",
+      "topic": "NIST Artificial Intelligence Risk Management & Safety Publications",
+      "category": "AI & Artificial Intelligence",
+      "sourceName": "NIST.gov",
+      "sourceUrl": "https://www.nist.gov/artificial-intelligence",
+      "kind": "Government Source",
+      "note": "Primary federal updates from the National Institute of Standards and Technology on AI evaluation and standards.",
+      "checkedAt": "2026-11-29T09:30:00-05:00"
+    },
+    {
+      "id": "ftc-tech-enforcement",
+      "topic": "Federal Trade Commission — Technology & Consumer Protection Releases",
+      "category": "Business & Startups",
+      "sourceName": "FTC.gov",
+      "sourceUrl": "https://www.ftc.gov/news-events/news/press-releases",
+      "kind": "Government Source",
+      "note": "Official U.S. regulatory press releases covering competition, consumer privacy, and deceptive AI claims.",
+      "checkedAt": "2026-11-29T09:30:00-05:00"
+    },
+    {
+      "id": "nasa-missions-feed",
+      "topic": "NASA — Active Missions, Launch Schedules & Science Bulletins",
+      "category": "Science",
+      "sourceName": "NASA.gov",
+      "sourceUrl": "https://www.nasa.gov/news/all-news/",
+      "kind": "Government Source",
+      "note": "Official U.S. space agency news releases, Artemis updates, and Earth science dispatches.",
+      "checkedAt": "2026-11-29T09:30:00-05:00"
+    },
+    {
+      "id": "chips-gov-updates",
+      "topic": "CHIPS for America — Domestic Semiconductor Manufacturing Program",
+      "category": "Technology",
+      "sourceName": "CHIPS.gov",
+      "sourceUrl": "https://www.chips.gov/",
+      "kind": "Government Source",
+      "note": "Department of Commerce announcements tracking U.S. fabrication awards and supply chain investments.",
+      "checkedAt": "2026-11-29T09:30:00-05:00"
+    }
+  ],
+  "editorialWatchlist": [
+    {
+      "id": "watch-grid-power",
+      "title": "Data Center Power Demand & U.S. Regional Grid Bottlenecks",
+      "category": "AI & Artificial Intelligence",
+      "kind": "Editorial Watchlist",
+      "summary": "Why electric utility interconnection queues in Virginia, Texas, and the Midwest have become the primary constraint on cloud buildouts.",
+      "articleSlug": "us-data-centers-power-grid-constraint"
+    },
+    {
+      "id": "watch-chips-packaging",
+      "title": "Advanced Chip Packaging Moves Onshore in Arizona and Ohio",
+      "category": "Technology",
+      "kind": "Editorial Watchlist",
+      "summary": "Beyond front-end wafer fabs, U.S. semiconductor policy is increasingly focused on testing, substrates, and advanced packaging capacity.",
+      "articleSlug": "us-semiconductor-packaging-supply-chain"
+    },
+    {
+      "id": "watch-local-ai",
+      "title": "On-Device & Local Open-Weight Models Gain Enterprise Interest",
+      "category": "Free AI Tools",
+      "kind": "Editorial Watchlist",
+      "summary": "Privacy-conscious teams are evaluating local inference tools alongside cloud APIs to reduce per-seat software costs.",
+      "articleSlug": "how-to-run-local-ai-models-private-workstation"
+    },
+    {
+      "id": "watch-streaming-bundles",
+      "title": "U.S. Streaming Platforms Pivot Back Toward Bundled Pricing",
+      "category": "Entertainment",
+      "kind": "Editorial Watchlist",
+      "summary": "Rising subscriber churn is pushing major American media companies toward ad-supported tiers and multi-service bundles.",
+      "articleSlug": "us-streaming-bundles-ad-tiers-economics"
+    }
+  ]
+}

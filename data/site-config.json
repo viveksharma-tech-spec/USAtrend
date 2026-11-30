@@ -1,0 +1,152 @@
+{
+  "siteName": "US Trend Radar",
+  "tagline": "Discover What's Trending in America.",
+  "edition": "U.S. Edition",
+  "language": "en-US",
+  "currency": "USD",
+  "timezone": "America/New_York",
+  "siteUrl": "https://ustrend.netlify.app",
+  "contactEmail": "editorial@ustrendradar.example",
+  "advertisingEmail": "advertising@ustrendradar.example",
+  "analyticsConnected": false,
+  "newsletterConnected": false,
+  "demoModeLabel": "Sample Demo Edition — Original Demonstration Reporting",
+  "seoKeywords": [
+    "US technology news",
+    "AI news USA",
+    "trending in America",
+    "free AI tools directory",
+    "best free AI tools with verified free plans",
+    "US startup and B2B SaaS trends",
+    "how to run local AI models for free",
+    "US tech policy and cybersecurity guides"
+  ],
+  "categories": [
+    {
+      "name": "AI & Artificial Intelligence",
+      "shortName": "AI",
+      "slug": "ai-and-artificial-intelligence",
+      "description": "In-depth reporting on U.S. artificial intelligence infrastructure, enterprise AI deployment, data center power demand, and NIST safety standards.",
+      "keywords": [
+        "AI news USA",
+        "enterprise artificial intelligence trends",
+        "AI data center power grid bottleneck",
+        "NIST AI safety and evaluation standards",
+        "how US utilities manage AI electricity demand"
+      ],
+      "url": "/category/ai-and-artificial-intelligence.html"
+    },
+    {
+      "name": "Technology",
+      "shortName": "Technology",
+      "slug": "technology",
+      "description": "Coverage of U.S. semiconductor manufacturing, chip packaging supply chains, cloud infrastructure, cybersecurity, and consumer hardware.",
+      "keywords": [
+        "US technology news",
+        "domestic semiconductor packaging supply chain",
+        "CHIPS Act manufacturing updates",
+        "cloud infrastructure and hardware trends",
+        "why advanced chip packaging matters in the United States"
+      ],
+      "url": "/category/technology.html"
+    },
+    {
+      "name": "USA Trending",
+      "shortName": "USA Trending",
+      "slug": "usa-trending",
+      "description": "Verified American public-interest tech topics, federal agency briefings, right-to-repair laws, and national consumer tech trends.",
+      "keywords": [
+        "trending in America today",
+        "US tech policy news",
+        "federal AI software evaluation standards",
+        "US consumer tech upgrade cycles and right to repair",
+        "verified Google Trends USA tech topics"
+      ],
+      "url": "/category/usa-trending.html"
+    },
+    {
+      "name": "Business & Startups",
+      "shortName": "Business",
+      "slug": "business-and-startups",
+      "description": "Analysis of U.S. venture capital discipline, B2B SaaS usage-based pricing, enterprise software budgets, and profitable startup operations.",
+      "keywords": [
+        "US startup news",
+        "B2B SaaS usage based pricing trends",
+        "AI inference costs and SaaS gross margins",
+        "enterprise software procurement trends USA",
+        "profitable early stage American startups"
+      ],
+      "url": "/category/business-and-startups.html"
+    },
+    {
+      "name": "Gaming",
+      "shortName": "Gaming",
+      "slug": "gaming",
+      "description": "Reporting on American PC and console gaming, mid-budget AA game studios, handheld PC optimization, and Steam distribution economics.",
+      "keywords": [
+        "PC gaming news USA",
+        "mid budget AA game studios",
+        "handheld gaming PC optimization",
+        "indie game studio economics on Steam",
+        "why smaller PC studios outperform AAA delays"
+      ],
+      "url": "/category/gaming.html"
+    },
+    {
+      "name": "Science",
+      "shortName": "Science",
+      "slug": "science",
+      "description": "Coverage of U.S. commercial orbital launch cadence, NASA lunar logistics, utility-scale LFP battery storage, and clean grid engineering.",
+      "keywords": [
+        "US science and space news",
+        "NASA Commercial Lunar Payload Services CLPS",
+        "utility scale LFP battery storage Texas ERCOT",
+        "commercial rocket launch cadence Florida California",
+        "how grid batteries stabilize peak electricity demand"
+      ],
+      "url": "/category/science.html"
+    },
+    {
+      "name": "Entertainment",
+      "shortName": "Entertainment",
+      "slug": "entertainment",
+      "description": "Analysis of U.S. streaming bundle pricing, ad-supported TV tiers, live sports broadcast economics, and Hollywood post-production workflows.",
+      "keywords": [
+        "US streaming economics",
+        "streaming bundles vs ad supported plans",
+        "how streaming platforms reduce subscriber churn",
+        "live sports rights impact on US streaming prices",
+        "digital media industry trends America"
+      ],
+      "url": "/category/entertainment.html"
+    },
+    {
+      "name": "Free AI Tools",
+      "shortName": "Free AI Tools",
+      "slug": "free-ai-tools",
+      "description": "Verified directory and practical guides to free-tier AI software, local open-weight models, and zero-subscription productivity tools.",
+      "keywords": [
+        "best free AI tools 2026",
+        "free AI tools directory verified free plans",
+        "free local AI tools Ollama LM Studio",
+        "free AI coding and research tools without subscription",
+        "how to run open weight AI models locally for free"
+      ],
+      "url": "/category/free-ai-tools.html"
+    },
+    {
+      "name": "How-To Guides",
+      "shortName": "How-To Guides",
+      "slug": "how-to-guides",
+      "description": "Step-by-step American consumer tech checklists covering smartphone privacy settings, local AI setup, and vetting AI tool data terms.",
+      "keywords": [
+        "technology how to guides USA",
+        "how to audit iPhone and Android privacy settings",
+        "how to check if free AI tools train on your data",
+        "step by step smartphone security checklist passkeys",
+        "practical AI privacy checklist for work documents"
+      ],
+      "url": "/category/how-to-guides.html"
+    }
+  ]
+}

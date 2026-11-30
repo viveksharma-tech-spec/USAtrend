@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Login — US Trend Radar</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <main class="login-wrap">
+    <section class="login-card" aria-labelledby="login-heading">
+      <span class="admin-badge">Private Editorial Desk</span>
+      <h1 class="login-title" id="login-heading">US Trend Radar Admin</h1>
+      <p class="muted" style="margin-top:0;">Sign in with your administrator email and password. Sessions are verified server-side using signed <code>HttpOnly</code> cookies.</p>
+
+      <div id="login-alert" class="alert" hidden role="alert"></div>
+
+      <form id="admin-login-form" style="display:flex;flex-direction:column;gap:0.95rem;">
+        <div class="field">
+          <label for="login-email">Admin Email</label>
+          <input id="login-email" type="email" required autocomplete="username" placeholder="owner@yourdomain.com">
+        </div>
+        <div class="field">
+          <label for="login-password">Password</label>
+          <input id="login-password" type="password" required autocomplete="current-password" placeholder="Enter admin password">
+        </div>
+        <button type="submit" class="btn btn-primary" id="login-submit-btn">Sign In to Admin Panel</button>
+      </form>
+
+      <p class="muted" style="margin-top:1.25rem;margin-bottom:0;">
+        <a href="../index.html" style="color:var(--blue);text-decoration:underline;">&larr; Return to Public US Trend Radar</a>
+      </p>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      'use strict';
+      var alertEl = document.getElementById('login-alert');
+      var form = document.getElementById('admin-login-form');
+      var submitBtn = document.getElementById('login-submit-btn');
+
+      function showAlert(msg, kind) {
+        alertEl.textContent = msg;
+        alertEl.className = 'alert ' + (kind || 'error');
+        alertEl.hidden = false;
+      }
+
+      if (window.location.protocol === 'file:') {
+        showAlert('Security notice: The Admin Panel requires a server backend (Netlify Functions/Edge or local server.ps1) and cannot authenticate via file://.', 'warn');
+        if (submitBtn) submitBtn.disabled = true;
+        return;
+      }
+
+      // If already signed in, verify server-side and redirect to /admin/index.html
+      fetch('/api/auth/session', { credentials: 'same-origin' })
+        .then(function (r) { if (r.ok) window.location.replace('/admin/index.html'); })
+        .catch(function () {});
+
+      form.addEventListener('submit', async function (ev) {
+        ev.preventDefault();
+        alertEl.hidden = true;
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Verifying...';
+
+        try {
+          var res = await fetch('/api/auth/login', {
+            method: 'POST',
+            credentials: 'same-origin',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              email: document.getElementById('login-email').value.trim(),
+              password: document.getElementById('login-password').value
+            })
+          });
+          var data = await res.json().catch(function () { return {}; });
+          if (!res.ok) {
+            showAlert(data.error || 'Authentication failed.', 'error');
+            submitBtn.disabled = false;
+            submitBtn.textContent = 'Sign In to Admin Panel';
+            return;
+          }
+          window.location.replace('/admin/index.html');
+        } catch (err) {
+          showAlert('Unable to reach authentication server.', 'error');
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Sign In to Admin Panel';
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

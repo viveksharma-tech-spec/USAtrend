@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Article Search — US Tech, AI &amp; Startup Archive | US Trend Radar</title>
+  <meta name="description" content="Search US Trend Radar articles by headline, full body text, long-tail topic keywords, category, and Eastern Time publication date.">
+  <meta name="keywords" content="search US technology articles, AI infrastructure archive, SaaS pricing news search, smartphone privacy guides">
+  <link rel="canonical" href="https://ustrend.netlify.app/search.html">
+  <link rel="alternate" hreflang="en-US" href="https://ustrend.netlify.app/search.html">
+  <link rel="alternate" hreflang="x-default" href="https://ustrend.netlify.app/search.html">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Smart Article Search — US Trend Radar">
+  <meta property="og:description" content="Search across U.S. technology, AI, business, science, and how-to articles with category and date filters.">
+  <meta name="twitter:card" content="summary">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="search" data-root=".">
+  <a class="skip-link" href="#main-content">Skip to search</a>
+  <header id="site-header"></header>
+  <main id="main-content">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> <span>/</span> <span aria-current="page">Smart Search</span></nav>
+      <div class="page-header-band">
+        <span class="kicker">Archive &amp; Discovery</span>
+        <h1 class="page-title">Smart Article Search</h1>
+        <p class="page-subtitle">Search across article headlines, full text, authors, and primary topics. Narrow results by section or Eastern Time publication date.</p>
+      </div>
+      <form class="filter-toolbar" onsubmit="return false;" aria-label="Article search filters">
+        <div class="filter-group" style="flex:2;">
+          <label for="search-q">Keyword (Title &amp; Body)</label>
+          <input id="search-q" type="search" placeholder="e.g., semiconductor, grid, local AI, streaming...">
+        </div>
+        <div class="filter-group">
+          <label for="search-category">Category</label>
+          <select id="search-category"><option value="all">All Categories</option></select>
+        </div>
+        <div class="filter-group">
+          <label for="search-date-range">Date Range</label>
+          <select id="search-date-range">
+            <option value="all">Any Date</option>
+            <option value="7">Last 7 Days</option>
+            <option value="30">Last 30 Days</option>
+            <option value="90">Last 90 Days</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="search-exact-date">Specific Date</label>
+          <input id="search-exact-date" type="date">
+        </div>
+        <div><button type="button" class="btn-secondary" id="search-reset-btn">Reset</button></div>
+      </form>
+      <p class="field-hint" id="search-count" role="status" aria-live="polite" style="margin-bottom:1.25rem;"></p>
+      <div class="grid-3" id="search-results-mount" style="padding-bottom:2rem;"></div>
+    </div>
+  </main>
+  <footer class="site-footer" id="site-footer"></footer>
+  <script src="assets/js/data-bundle.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

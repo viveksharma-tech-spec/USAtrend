@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page Not Found (404) — US Trend Radar</title>
+  <meta name="description" content="The requested page could not be found on US Trend Radar.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="404" data-root=".">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main-content">
+    <div class="container" style="padding:3.5rem 1.25rem;">
+      <div class="empty-state" style="max-width:640px;margin:0 auto;">
+        <span class="kicker">Error 404</span>
+        <h1 class="page-title" style="margin-top:0.35rem;">We Could Not Find That Page</h1>
+        <p style="color:var(--text-secondary);">The article or section URL you requested may have moved or does not exist. Try searching our archive or returning to the U.S. Edition front page.</p>
+        <form action="search.html" method="get" style="display:flex;gap:0.5rem;justify-content:center;flex-wrap:wrap;margin:1.25rem 0;">
+          <label class="sr-only" for="notfound-q">Search articles</label>
+          <input id="notfound-q" name="q" type="search" placeholder="Search US Trend Radar..." style="padding:0.55rem 0.75rem;border:1px solid var(--border-medium);min-width:230px;background:var(--bg-page);">
+          <button type="submit" class="btn-primary">Search</button>
+        </form>
+        <div style="display:flex;gap:0.75rem;justify-content:center;flex-wrap:wrap;">
+          <a href="index.html" class="btn-secondary">Front Page</a>
+          <a href="tools.html" class="btn-secondary">Free AI Tools</a>
+          <a href="trending.html" class="btn-secondary">Trending Radar</a>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer" id="site-footer"></footer>
+  <script src="assets/js/data-bundle.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

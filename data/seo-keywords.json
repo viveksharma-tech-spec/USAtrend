@@ -1,0 +1,103 @@
+{
+  "targetMarkets": [
+    "United States (Primary)",
+    "United Kingdom",
+    "Canada",
+    "Australia"
+  ],
+  "strategyNote": "High-intent English head keywords and long-tail informational/commercial-investigation queries tailored for Tier 1 readers and Google AdSense/direct tech sponsorships. Never fabricate search volume or CPC claims.",
+  "sitewideHeadKeywords": [
+    "US technology news",
+    "America trending news",
+    "AI news USA",
+    "free AI tools directory",
+    "enterprise AI trends",
+    "US startup news",
+    "cybersecurity privacy guides",
+    "semiconductor supply chain news"
+  ],
+  "sitewideLongTailKeywords": [
+    "what is trending in America right now in technology",
+    "best free AI tools with verified free plans 2026",
+    "how to run open weight AI models locally on Windows and Mac",
+    "AI data center power grid bottleneck in the United States",
+    "how to audit smartphone privacy settings iOS and Android",
+    "U.S. semiconductor advanced packaging supply chain analysis",
+    "free AI tools for coding research and writing without subscription",
+    "US streaming bundles vs ad supported tiers cost comparison"
+  ],
+  "byCategory": {
+    "ai-and-artificial-intelligence": {
+      "head": ["AI news USA", "artificial intelligence trends", "enterprise AI infrastructure", "AI safety standards"],
+      "longTail": [
+        "why US electric grid queues slow down AI data centers",
+        "enterprise AI deployment costs and power requirements in America",
+        "how NIST AI risk management framework affects software vendors"
+      ]
+    },
+    "technology": {
+      "head": ["US tech news", "semiconductor manufacturing USA", "cloud infrastructure", "consumer hardware"],
+      "longTail": [
+        "why domestic semiconductor packaging matters for US chip supply chain",
+        "CHIPS Act Arizona and Ohio fabrication packaging updates",
+        "right to repair laws in California New York and Minnesota"
+      ]
+    },
+    "usa-trending": {
+      "head": ["trending in America", "US tech policy", "Google Trends USA", "federal tech announcements"],
+      "longTail": [
+        "federal AI evaluation standards for government software procurement",
+        "what Americans search most during smartphone upgrade cycles",
+        "verified US trending technology and policy topics today"
+      ]
+    },
+    "business-and-startups": {
+      "head": ["US startups", "B2B SaaS pricing", "venture capital trends", "enterprise software"],
+      "longTail": [
+        "why American B2B startups are shifting from seat licenses to usage pricing",
+        "how AI inference costs impact SaaS gross margins for startups",
+        "lean startup hiring and capital efficiency trends in San Francisco and Austin"
+      ]
+    },
+    "gaming": {
+      "head": ["PC gaming news USA", "indie game studios", "handheld gaming PC", "game development economics"],
+      "longTail": [
+        "why mid budget AA PC game studios outperform mega budget releases",
+        "how handheld PC gaming devices influence game optimization",
+        "Steam playable demos and early access growth for small studios"
+      ]
+    },
+    "science": {
+      "head": ["US space launch news", "NASA CLPS", "utility battery storage", "clean grid engineering"],
+      "longTail": [
+        "how commercial orbital launch cadence changes NASA lunar payload testing",
+        "utility scale LFP battery storage growth in Texas ERCOT and California",
+        "how grid scale batteries smooth evening electricity peak demand"
+      ]
+    },
+    "entertainment": {
+      "head": ["US streaming news", "streaming bundles", "ad supported streaming", "media economics"],
+      "longTail": [
+        "why US streaming platforms are returning to multi service bundles",
+        "how ad supported streaming tiers reduce monthly subscriber churn",
+        "live sports streaming rights impact on US household TV bills"
+      ]
+    },
+    "free-ai-tools": {
+      "head": ["free AI tools", "AI tools directory", "local AI software", "no cost AI apps"],
+      "longTail": [
+        "best verified free AI tools for students writers and developers",
+        "free open source local AI tools Ollama vs LM Studio comparison",
+        "free AI research tools with source citations like NotebookLM and Perplexity"
+      ]
+    },
+    "how-to-guides": {
+      "head": ["tech how to guides", "smartphone privacy checklist", "AI data privacy", "local AI setup"],
+      "longTail": [
+        "how to run open weight AI models locally for free with 16GB RAM",
+        "how to audit iPhone and Android location and ad tracking settings in 10 minutes",
+        "how to check if free AI tools train on your uploaded work documents"
+      ]
+    }
+  }
+}

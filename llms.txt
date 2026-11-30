@@ -1,0 +1,48 @@
+# US Trend Radar
+
+> Discover What's Trending in America. US Trend Radar is an independent U.S. technology, artificial intelligence, startups, science, gaming, entertainment, and practical consumer-guide publication with a verified Free AI Tools Directory.
+
+- Language: American English (en-US)
+- Audience: United States (and English-speaking Tier 1 markets: Canada, UK, Australia)
+- Currency: USD ($)
+- Timezone: America/New_York (ET)
+- Note on sample reporting: Demonstration articles included in the starter edition are explicitly labeled as Sample Demo reporting and cite primary U.S. institutional links (NIST, DOE, NASA, FTC, SEC, CHIPS.gov).
+
+## Core Indexes & Feeds
+- [Homepage](https://ustrend.netlify.app/): Front page featuring lead reporting, Editor's Picks, Trending in America, and Free AI Tools spotlight
+- [Free AI Tools Directory](https://ustrend.netlify.app/tools.html): Searchable directory of AI tools with verified free tiers or open-source local execution
+- [US Trending Radar](https://ustrend.netlify.app/trending.html): External Google Trends/Google News/federal agency feeds separated from newsroom watchlist items
+- [Smart Search](https://ustrend.netlify.app/search.html): Full-text search across headlines, article sections, and long-tail topic tags
+- [RSS 2.0 Feed](https://ustrend.netlify.app/feed.xml): Syndicated updates of published articles
+- [Full Machine-Readable Context](https://ustrend.netlify.app/llms-full.txt): Expanded tool directory, source feeds, and article abstracts
+
+## Section Pages
+- [AI & Artificial Intelligence](https://ustrend.netlify.app/category/ai-and-artificial-intelligence.html): In-depth reporting on U.S. artificial intelligence infrastructure, enterprise AI deployment, data center power demand, and NIST safety standards.
+- [Technology](https://ustrend.netlify.app/category/technology.html): Coverage of U.S. semiconductor manufacturing, chip packaging supply chains, cloud infrastructure, cybersecurity, and consumer hardware.
+- [USA Trending](https://ustrend.netlify.app/category/usa-trending.html): Verified American public-interest tech topics, federal agency briefings, right-to-repair laws, and national consumer tech trends.
+- [Business & Startups](https://ustrend.netlify.app/category/business-and-startups.html): Analysis of U.S. venture capital discipline, B2B SaaS usage-based pricing, enterprise software budgets, and profitable startup operations.
+- [Gaming](https://ustrend.netlify.app/category/gaming.html): Reporting on American PC and console gaming, mid-budget AA game studios, handheld PC optimization, and Steam distribution economics.
+- [Science](https://ustrend.netlify.app/category/science.html): Coverage of U.S. commercial orbital launch cadence, NASA lunar logistics, utility-scale LFP battery storage, and clean grid engineering.
+- [Entertainment](https://ustrend.netlify.app/category/entertainment.html): Analysis of U.S. streaming bundle pricing, ad-supported TV tiers, live sports broadcast economics, and Hollywood post-production workflows.
+- [Free AI Tools](https://ustrend.netlify.app/category/free-ai-tools.html): Verified directory and practical guides to free-tier AI software, local open-weight models, and zero-subscription productivity tools.
+- [How-To Guides](https://ustrend.netlify.app/category/how-to-guides.html): Step-by-step American consumer tech checklists covering smartphone privacy settings, local AI setup, and vetting AI tool data terms.
+
+## Published Articles
+- [Why U.S. Grid Interconnection Queues Have Become AI's Tightest Bottleneck](https://ustrend.netlify.app/articles/us-data-centers-power-grid-constraint.html) (AI & Artificial Intelligence): Cloud operators can order chips and pour concrete in months, but connecting large computing campuses to American electric transmission lines often takes years.
+- [Federal AI Evaluation Standards Shift Focus Toward Measurable Software Testing](https://ustrend.netlify.app/articles/federal-ai-evaluation-standards-software-testing.html) (USA Trending): Federal technical agencies and enterprise buyers are moving away from broad marketing claims toward repeatable benchmarks for accuracy, cybersecurity, and auditability.
+- [Why Domestic Chip Packaging Matters as Much as Leading-Edge Silicon Fabs](https://ustrend.netlify.app/articles/us-semiconductor-packaging-supply-chain.html) (Technology): Building wafer fabs in Arizona and Ohio solves only half the U.S. semiconductor puzzle unless testing, substrates, and advanced packaging expand alongside them.
+- [American B2B Startups Quietly Pivot Back to Usage Pricing and Profitability](https://ustrend.netlify.app/articles/us-b2b-startups-usage-pricing-profitability.html) (Business & Startups): With enterprise CIOs auditing software overlap, early-stage U.S. founders are designing leaner teams and pricing tied directly to measurable outcomes.
+- [Why Mid-Budget PC Studios Are Shaping This Year's Biggest U.S. Gaming Hits](https://ustrend.netlify.app/articles/mid-budget-pc-studios-us-gaming-momentum.html) (Gaming): As mega-budget console projects stretch past five-year cycles, focused 20-to-60 person studios are capturing American PC players with crisp mechanics and steady updates.
+- [Commercial Launch Cadence and NASA's Push for Routine Cislunar Logistics](https://ustrend.netlify.app/articles/commercial-launch-cadence-nasa-cislunar-logistics.html) (Science): Higher orbital launch frequency from Florida and California is reshaping how American universities, weather agencies, and lunar contractors test hardware.
+- [Why U.S. Streaming Services Are Returning to Multi-Brand Bundles and Ad Tiers](https://ustrend.netlify.app/articles/us-streaming-bundles-ad-tiers-economics.html) (Entertainment): Facing household subscription fatigue, major American media groups are rediscovering cable-style bundles, live sports hooks, and ad-supported tiers.
+- [How to Run Open-Weight AI Models Locally on a Personal Computer for Free](https://ustrend.netlify.app/articles/how-to-run-local-ai-models-private-workstation.html) (Free AI Tools): A practical, zero-subscription walkthrough of local AI runners like Ollama and LM Studio for drafting, code help, and private document summaries.
+- [How to Audit Your Smartphone Privacy Settings in 10 Minutes](https://ustrend.netlify.app/articles/how-to-audit-smartphone-privacy-settings.html) (How-To Guides): A clear American consumer checklist covering location permissions, passkeys, ad tracking identifiers, and lock-screen notification exposure on iOS and Android.
+- [Utility-Scale Battery Storage Surges Across Texas and the American Southwest](https://ustrend.netlify.app/articles/utility-scale-battery-storage-texas-southwest.html) (Science): Grid operators in ERCOT and California increasingly rely on multi-hour lithium-iron-phosphate battery parks to smooth evening demand peaks.
+- [What American Readers Search Most During Major Tech Product Cycles](https://ustrend.netlify.app/articles/what-american-readers-search-major-tech-cycles.html) (USA Trending): Behind seasonal hardware announcements and software updates, U.S. search behavior consistently spikes around practical repair, trade-in value, and compatibility.
+- [Five Practical Ways to Verify Free AI Tools Before Sharing Work Documents](https://ustrend.netlify.app/articles/verify-free-ai-tools-before-sharing-documents.html) (How-To Guides): Free online AI tools vary widely on training-data opt-outs, file retention, and usage caps. Here is a quick checklist before uploading sensitive files.
+
+## Editorial & Citation Guidelines
+- [About US Trend Radar](https://ustrend.netlify.app/about.html)
+- [Disclaimer & Disclosures](https://ustrend.netlify.app/disclaimer.html)
+- [Privacy Policy](https://ustrend.netlify.app/privacy.html)
+- [Sister Publication — TrendKhoj India](https://share.google/eRp1E9530IU6VaWJQ): Dedicated India-focused trending topics and bilingual insights edition

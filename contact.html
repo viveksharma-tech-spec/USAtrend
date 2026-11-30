@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us — US Trend Radar</title>
+  <meta name="description" content="Contact the US Trend Radar editorial desk for corrections, story tips, advertising inquiries, and partnership questions.">
+  <link rel="canonical" href="https://ustrend.netlify.app/contact.html">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="contact" data-root=".">
+  <a class="skip-link" href="#main-content">Skip to contact form</a>
+  <header id="site-header"></header>
+  <main id="main-content">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> <span>/</span> <span aria-current="page">Contact Us</span></nav>
+      <div class="page-header-band">
+        <span class="kicker">Newsroom &amp; Business Desk</span>
+        <h1 class="page-title">Contact US Trend Radar</h1>
+        <p class="page-subtitle">Reach our editorial team for corrections, primary source submissions, or legitimate sponsorship inquiries.</p>
+      </div>
+      <div class="prose-wrap">
+        <p><strong>Editorial Desk:</strong> <code>editorial@ustrendradar.example</code><br>
+        <strong>Advertising &amp; Sponsorships:</strong> <code>advertising@ustrendradar.example</code><br>
+        <strong>Operating Timezone:</strong> Monday&ndash;Friday, 9:00 AM &ndash; 5:30 PM ET (<code>America/New_York</code>)</p>
+        <h2>Send a Message (Static Preview Form)</h2>
+        <p class="field-hint">Transparency note: Because this site runs on static ₹0 hosting, this form validates input and drafts an email link rather than pretending to transmit to a hidden backend. Add <code>data-netlify="true"</code> when deploying to Netlify to enable live submissions.</p>
+        <form id="contact-form" class="form-grid" onsubmit="return false;" style="margin-top:1rem;">
+          <div class="form-field"><label for="contact-name">Your Name</label><input id="contact-name" type="text" required placeholder="Alex Morgan"></div>
+          <div class="form-field"><label for="contact-email">Email Address</label><input id="contact-email" type="email" required placeholder="you@example.com"></div>
+          <div class="form-field full">
+            <label for="contact-topic">Inquiry Type</label>
+            <select id="contact-topic">
+              <option value="Editorial Correction or Tip">Editorial Correction or Tip</option>
+              <option value="AI Tool Submission">Free AI Tool Listing Verification</option>
+              <option value="Advertising / Sponsorship">Advertising &amp; Sponsorship</option>
+              <option value="General Question">General Question</option>
+            </select>
+          </div>
+          <div class="form-field full"><label for="contact-message">Message</label><textarea id="contact-message" rows="5" required placeholder="Share source links, correction details, or inquiry notes..."></textarea></div>
+          <div class="form-field full">
+            <button type="submit" class="btn-primary" style="align-self:flex-start;">Prepare Message</button>
+            <p class="form-status" id="contact-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer" id="site-footer"></footer>
+  <script src="assets/js/data-bundle.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+# US Trend Radar — Full AI & Search Context
+
+> Discover What's Trending in America. Canonical URL: https://ustrend.netlify.app/
+
+## Verified Free AI Tools Directory (14 Tools)
+Last verified: 2026-11-29T10:00:00-05:00
+Free plan availability is listed only where a documented free tier or open-source release exists on the official provider site. Paid tiers and limits may change by provider.
+
+- **ChatGPT** by OpenAI (Writing & Research) — Verified Free Tier. Official site: https://chatgpt.com/. Best use case: Drafting outlines, summarizing long documents, brainstorming structured comparisons, and everyday Q&A.
+- **Claude** by Anthropic (Writing & Coding) — Verified Free Tier. Official site: https://claude.ai/. Best use case: Long-form editorial editing, nuanced document analysis, and structured coding assistance.
+- **Google Gemini** by Google (Writing & Research) — Verified Free Tier. Official site: https://gemini.google.com/. Best use case: Research across Google services, multimodal image questions, and rapid synthesis.
+- **NotebookLM** by Google (Research & Citations) — Verified Free Tier. Official site: https://notebooklm.google.com/. Best use case: Studying PDFs, transcripts, and policy filings with inline citations tied strictly to uploaded sources.
+- **Perplexity** by Perplexity AI (Search & Citations) — Verified Free Tier. Official site: https://www.perplexity.ai/. Best use case: Quick fact-checking and discovering primary source links before reading full reports.
+- **GitHub Copilot Free** by GitHub (Coding & Development) — Verified Free Tier. Official site: https://github.com/features/copilot. Best use case: Inline code completions, unit test scaffolding, and explaining unfamiliar repositories.
+- **Google AI Studio** by Google (Developer & API) — Verified Free Tier. Official site: https://aistudio.google.com/. Best use case: Testing system prompts, structured JSON outputs, and prototyping Gemini API workflows.
+- **Hugging Face Spaces** by Hugging Face (Open Models & Research) — Verified Free Tier. Official site: https://huggingface.co/spaces. Best use case: Trying open-weight vision, audio transcription, and text models directly in the browser.
+- **Ollama** by Ollama (Local & Privacy) — Free & Open Source (Local). Official site: https://ollama.com/. Best use case: Offline AI assistance and private document summarization without sending data to cloud servers.
+- **Microsoft Copilot** by Microsoft (Productivity) — Verified Free Tier. Official site: https://copilot.microsoft.com/. Best use case: Quick Windows and Edge browser research, drafting emails, and everyday explanations.
+- **Canva Free / Magic Studio** by Canva (Design & Media) — Verified Free Tier (Limited AI Uses). Official site: https://www.canva.com/magic/. Best use case: Creating social thumbnails, clean charts, and quick presentation layouts.
+- **Grammarly** by Grammarly (Writing & Editing) — Verified Free Tier. Official site: https://www.grammarly.com/. Best use case: Proofreading American English news copy, emails, and reports before publication.
+- **ElevenLabs** by ElevenLabs (Audio & Voice) — Verified Free Tier. Official site: https://elevenlabs.io/. Best use case: Testing speech synthesis and accessibility voiceovers on short scripts.
+- **LM Studio** by Element Labs (Local & Privacy) — Free for Personal & Work Use. Official site: https://lmstudio.ai/. Best use case: Inspecting model parameters, loading local PDFs, and serving a private localhost OpenAI-compatible endpoint.
+
+## Official U.S. Trend & Institutional Sources
+- **Google Trends — United States Daily & Real-Time Feeds** (Google Trends (US)): https://trends.google.com/trending?geo=US — Official Google public dashboard showing real-time U.S. search interest spikes without third-party score fabrication.
+- **Google News — U.S. Technology & Business Coverage** (Google News (US)): https://news.google.com/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRGRqTVhZU0FtVnVHZ0pWVXlnQVAB?hl=en-US&gl=US&ceid=US%3Aen — Aggregated U.S. technology headlines from verified national and trade publications.
+- **NIST Artificial Intelligence Risk Management & Safety Publications** (NIST.gov): https://www.nist.gov/artificial-intelligence — Primary federal updates from the National Institute of Standards and Technology on AI evaluation and standards.
+- **Federal Trade Commission — Technology & Consumer Protection Releases** (FTC.gov): https://www.ftc.gov/news-events/news/press-releases — Official U.S. regulatory press releases covering competition, consumer privacy, and deceptive AI claims.
+- **NASA — Active Missions, Launch Schedules & Science Bulletins** (NASA.gov): https://www.nasa.gov/news/all-news/ — Official U.S. space agency news releases, Artemis updates, and Earth science dispatches.
+- **CHIPS for America — Domestic Semiconductor Manufacturing Program** (CHIPS.gov): https://www.chips.gov/ — Department of Commerce announcements tracking U.S. fabrication awards and supply chain investments.
+
+## Published Articles (12)
+
+### Why U.S. Grid Interconnection Queues Have Become AI's Tightest Bottleneck
+- URL: https://ustrend.netlify.app/articles/us-data-centers-power-grid-constraint.html
+- Category: AI & Artificial Intelligence
+- Author: Rachel Mercer | Published: 2026-11-29T08:15:00-05:00 | Sample Demo: True
+- Summary: Cloud operators can order chips and pour concrete in months, but connecting large computing campuses to American electric transmission lines often takes years.
+- Keywords: AI data center power consumption USA, US electric grid interconnection queue delays, why power grid bottlenecks slow AI data center expansion, Northern Virginia Loudoun County data center electricity demand, utility transformer lead times for cloud computing campuses
+- Sources:
+  - [U.S. Department of Energy — Grid Deployment Office](https://www.energy.gov/gdo/grid-deployment-office)
+  - [Federal Energy Regulatory Commission (FERC) — Interconnection Rules](https://www.ferc.gov/electric-transmission)
+  - [Lawrence Berkeley National Laboratory — Electricity Markets & Policy](https://emp.lbl.gov/)
+
+### Federal AI Evaluation Standards Shift Focus Toward Measurable Software Testing
+- URL: https://ustrend.netlify.app/articles/federal-ai-evaluation-standards-software-testing.html
+- Category: USA Trending
+- Author: David Kowalski | Published: 2026-11-28T16:30:00-05:00 | Sample Demo: True
+- Summary: Federal technical agencies and enterprise buyers are moving away from broad marketing claims toward repeatable benchmarks for accuracy, cybersecurity, and auditability.
+- Keywords: federal AI evaluation standards USA, NIST AI risk management software testing, how US government agencies test enterprise AI software, CISA cybersecurity guidance for agentic AI workflows, enterprise AI procurement benchmarks and auditability
+- Sources:
+  - [NIST Artificial Intelligence Resource Center](https://www.nist.gov/artificial-intelligence)
+  - [CISA Cybersecurity & Infrastructure Security Agency](https://www.cisa.gov/)
+
+### Why Domestic Chip Packaging Matters as Much as Leading-Edge Silicon Fabs
+- URL: https://ustrend.netlify.app/articles/us-semiconductor-packaging-supply-chain.html
+- Category: Technology
+- Author: Hannah Cho | Published: 2026-11-28T11:20:00-05:00 | Sample Demo: True
+- Summary: Building wafer fabs in Arizona and Ohio solves only half the U.S. semiconductor puzzle unless testing, substrates, and advanced packaging expand alongside them.
+- Keywords: US semiconductor packaging supply chain, domestic chip packaging Arizona and Ohio, why advanced chip packaging matters for US silicon fabs, CHIPS for America national advanced packaging program, multi die chiplets and domestic substrate manufacturing
+- Sources:
+  - [CHIPS for America — U.S. Department of Commerce](https://www.chips.gov/)
+  - [NIST National Advanced Packaging Manufacturing Program](https://www.nist.gov/chips/research-development-programs/national-advanced-packaging-manufacturing-program)
+
+### American B2B Startups Quietly Pivot Back to Usage Pricing and Profitability
+- URL: https://ustrend.netlify.app/articles/us-b2b-startups-usage-pricing-profitability.html
+- Category: Business & Startups
+- Author: Marcus Vance | Published: 2026-11-27T14:00:00-05:00 | Sample Demo: True
+- Summary: With enterprise CIOs auditing software overlap, early-stage U.S. founders are designing leaner teams and pricing tied directly to measurable outcomes.
+- Keywords: US B2B SaaS usage based pricing trends, American software startups capital efficiency, how AI inference costs change B2B SaaS pricing models, enterprise CIO software budget audit and renewal criteria, profitable lean startup operations in San Francisco and Austin
+- Sources:
+  - [U.S. Small Business Administration (SBA)](https://www.sba.gov/)
+  - [SEC EDGAR Company Filings](https://www.sec.gov/edgar/searchedgar/companysearch)
+
+### Why Mid-Budget PC Studios Are Shaping This Year's Biggest U.S. Gaming Hits
+- URL: https://ustrend.netlify.app/articles/mid-budget-pc-studios-us-gaming-momentum.html
+- Category: Gaming
+- Author: Jordan Alvarez | Published: 2026-11-27T09:45:00-05:00 | Sample Demo: True
+- Summary: As mega-budget console projects stretch past five-year cycles, focused 20-to-60 person studios are capturing American PC players with crisp mechanics and steady updates.
+- Keywords: mid budget PC game studios USA, AA indie PC games vs AAA development delays, why 20 to 60 person PC studios are winning Steam players, handheld gaming PC optimization and frame pacing, playable Steam demos and organic PC game growth
+- Sources:
+  - [Entertainment Software Association (ESA)](https://www.theesa.com/)
+  - [Steamworks Documentation & Distribution](https://partner.steamgames.com/)
+
+### Commercial Launch Cadence and NASA's Push for Routine Cislunar Logistics
+- URL: https://ustrend.netlify.app/articles/commercial-launch-cadence-nasa-cislunar-logistics.html
+- Category: Science
+- Author: Dr. Elena Park | Published: 2026-11-26T15:10:00-05:00 | Sample Demo: True
+- Summary: Higher orbital launch frequency from Florida and California is reshaping how American universities, weather agencies, and lunar contractors test hardware.
+- Keywords: US commercial space launch cadence, NASA Commercial Lunar Payload Services CLPS, how reusable rockets lower university CubeSat launch wait times, Cape Canaveral and Vandenberg orbital rideshare scheduling, FAA airspace coordination for frequent US rocket launches
+- Sources:
+  - [NASA Commercial Lunar Payload Services (CLPS)](https://www.nasa.gov/commercial-lunar-payload-services/)
+  - [FAA Office of Commercial Space Transportation](https://www.faa.gov/space)
+
+### Why U.S. Streaming Services Are Returning to Multi-Brand Bundles and Ad Tiers
+- URL: https://ustrend.netlify.app/articles/us-streaming-bundles-ad-tiers-economics.html
+- Category: Entertainment
+- Author: Claire Bennett | Published: 2026-11-26T10:00:00-05:00 | Sample Demo: True
+- Summary: Facing household subscription fatigue, major American media groups are rediscovering cable-style bundles, live sports hooks, and ad-supported tiers.
+- Keywords: US streaming bundles and ad supported tiers, streaming subscription fatigue in American households, why US streaming platforms are bringing back cable style bundles, how ad supported tiers and live sports reduce streaming churn, comparing annual vs bundled streaming subscription costs in USD
+- Sources:
+  - [Federal Communications Commission — Media & Video](https://www.fcc.gov/media)
+  - [U.S. Copyright Office](https://www.copyright.gov/)
+
+### How to Run Open-Weight AI Models Locally on a Personal Computer for Free
+- URL: https://ustrend.netlify.app/articles/how-to-run-local-ai-models-private-workstation.html
+- Category: Free AI Tools
+- Author: Samuel Ortiz | Published: 2026-11-25T13:30:00-05:00 | Sample Demo: True
+- Summary: A practical, zero-subscription walkthrough of local AI runners like Ollama and LM Studio for drafting, code help, and private document summaries.
+- Keywords: how to run open weight AI models locally for free, Ollama vs LM Studio local AI setup guide, how much RAM and VRAM needed to run local AI models offline, private offline AI assistant for Windows and Mac without subscription, best quantized 7B and 3B local AI models for 16GB RAM laptops
+- Sources:
+  - [Ollama Official Documentation](https://ollama.com/)
+  - [LM Studio Official Site](https://lmstudio.ai/)
+  - [Hugging Face Open Models Hub](https://huggingface.co/models)
+
+### How to Audit Your Smartphone Privacy Settings in 10 Minutes
+- URL: https://ustrend.netlify.app/articles/how-to-audit-smartphone-privacy-settings.html
+- Category: How-To Guides
+- Author: Nina Patel | Published: 2026-11-25T09:15:00-05:00 | Sample Demo: True
+- Summary: A clear American consumer checklist covering location permissions, passkeys, ad tracking identifiers, and lock-screen notification exposure on iOS and Android.
+- Keywords: how to audit smartphone privacy settings iOS and Android, 10 minute phone privacy and security checklist USA, how to turn off cross app ad tracking ID on iPhone and Android, how to limit background GPS location permissions on smartphones, setting up phishing resistant passkeys instead of SMS two factor
+- Sources:
+  - [FTC Consumer Advice — Online Privacy & Security](https://consumer.ftc.gov/identity-theft-and-online-security/online-privacy-and-security)
+  - [CISA — Secure Our World Checklist](https://www.cisa.gov/secure-our-world)
+
+### Utility-Scale Battery Storage Surges Across Texas and the American Southwest
+- URL: https://ustrend.netlify.app/articles/utility-scale-battery-storage-texas-southwest.html
+- Category: Science
+- Author: Rachel Mercer | Published: 2026-11-24T12:00:00-05:00 | Sample Demo: True
+- Summary: Grid operators in ERCOT and California increasingly rely on multi-hour lithium-iron-phosphate battery parks to smooth evening demand peaks.
+- Keywords: utility scale battery storage Texas ERCOT and California, LFP grid battery storage American Southwest, how multi hour grid batteries smooth evening sunset power peaks, lithium iron phosphate vs cobalt grid energy storage safety, US clean energy storage interconnection trends
+- Sources:
+  - [U.S. Energy Information Administration (EIA)](https://www.eia.gov/electricity/)
+  - [U.S. Department of Energy — Energy Storage](https://www.energy.gov/oe/energy-storage)
+
+### What American Readers Search Most During Major Tech Product Cycles
+- URL: https://ustrend.netlify.app/articles/what-american-readers-search-major-tech-cycles.html
+- Category: USA Trending
+- Author: David Kowalski | Published: 2026-11-23T14:20:00-05:00 | Sample Demo: True
+- Summary: Behind seasonal hardware announcements and software updates, U.S. search behavior consistently spikes around practical repair, trade-in value, and compatibility.
+- Keywords: what Americans search during smartphone launch cycles, US electronics right to repair laws California New York Minnesota, smartphone battery replacement vs carrier trade in value USD, practical US consumer tech ownership questions on Google Trends, how longer phone upgrade cycles change consumer tech reporting
+- Sources:
+  - [Google Trends — United States](https://trends.google.com/trending?geo=US)
+  - [FTC — Repair Restrictions & Consumer Rights](https://www.ftc.gov/news-events/topics/repair-restrictions)
+
+### Five Practical Ways to Verify Free AI Tools Before Sharing Work Documents
+- URL: https://ustrend.netlify.app/articles/verify-free-ai-tools-before-sharing-documents.html
+- Category: How-To Guides
+- Author: Samuel Ortiz | Published: 2026-11-22T11:00:00-05:00 | Sample Demo: True
+- Summary: Free online AI tools vary widely on training-data opt-outs, file retention, and usage caps. Here is a quick checklist before uploading sensitive files.
+- Keywords: how to check if free AI tools train on your data, free AI tools data privacy checklist for work documents, difference between true free AI tiers and expiring trial credits, how to redact sensitive business data before using web AI tools, NIST and FTC guidance on evaluating free AI software terms
+- Sources:
+  - [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
+  - [FTC Business Guidance on AI Claims](https://www.ftc.gov/business-guidance/blog)

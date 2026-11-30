@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Panel — US Trend Radar</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body hidden>
+  <header class="admin-topbar">
+    <div class="admin-brand">
+      <strong>US Trend Radar</strong>
+      <span class="admin-badge">Private Admin</span>
+    </div>
+    <div class="admin-user-actions">
+      <span id="admin-email-label"></span>
+      <a class="btn btn-ghost btn-sm" href="../index.html">View Public Site</a>
+      <button type="button" class="btn btn-danger btn-sm" id="admin-logout-btn">Sign Out</button>
+    </div>
+  </header>
+
+  <main class="admin-shell">
+    <div id="admin-global-alert" class="alert" hidden role="status" aria-live="polite"></div>
+
+    <nav class="tabs-bar" aria-label="Admin sections">
+      <button type="button" class="tab-btn active" data-tab="articles">Articles</button>
+      <button type="button" class="tab-btn" data-tab="editor">Create / Edit Article</button>
+      <button type="button" class="tab-btn" data-tab="trends">Trending Topics</button>
+      <button type="button" class="tab-btn" data-tab="tools">AI Tools Directory</button>
+      <button type="button" class="tab-btn" data-tab="status">Security &amp; Hosting</button>
+    </nav>
+
+    <!-- TAB 1: Articles List -->
+    <section id="tab-articles" class="panel-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:1rem;">
+        <h2 style="margin:0;border:0;padding:0;">Articles &amp; Drafts</h2>
+        <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+          <input id="admin-article-search" type="search" placeholder="Filter articles..." style="width:210px;">
+          <button type="button" class="btn btn-primary" id="new-article-btn">+ New Article</button>
+        </div>
+      </div>
+      <div class="data-table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Status</th>
+              <th>Title</th>
+              <th>Category</th>
+              <th>Author</th>
+              <th>Date</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="admin-articles-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- TAB 2: Create / Edit Article -->
+    <section id="tab-editor" class="panel-card" hidden>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:1rem;">
+        <h2 id="editor-heading" style="margin:0;border:0;padding:0;">Create New Article</h2>
+        <button type="button" class="btn btn-secondary btn-sm" id="reset-editor-btn">Clear Form</button>
+      </div>
+      <form id="admin-article-form" class="form-grid" onsubmit="return false;">
+        <div class="field">
+          <label for="art-title">Article Title *</label>
+          <input id="art-title" type="text" required>
+        </div>
+        <div class="field">
+          <label for="art-slug">Slug (URL) *</label>
+          <input id="art-slug" type="text" required>
+        </div>
+        <div class="field">
+          <label for="art-category">Category *</label>
+          <select id="art-category"></select>
+        </div>
+        <div class="field">
+          <label for="art-author">Author *</label>
+          <input id="art-author" type="text" required>
+        </div>
+        <div class="field">
+          <label for="art-role">Author Role</label>
+          <input id="art-role" type="text" placeholder="Staff Reporter">
+        </div>
+        <div class="field">
+          <label for="art-date">Publication Date *</label>
+          <input id="art-date" type="date" required>
+        </div>
+        <div class="field full">
+          <label for="art-desc">Short Description *</label>
+          <textarea id="art-desc" rows="2" required></textarea>
+        </div>
+        <div class="field full">
+          <label for="art-image">Featured Image Path or Upload</label>
+          <div class="upload-row">
+            <input id="art-image" type="text" value="assets/images/articles/developer-desk.jpg" style="flex:1;min-width:220px;">
+            <input id="art-image-file" type="file" accept="image/jpeg,image/png,image/webp" style="width:auto;">
+            <button type="button" class="btn btn-secondary" id="upload-image-btn">Upload Image</button>
+          </div>
+          <span class="muted" id="upload-status"></span>
+        </div>
+        <div class="field">
+          <label for="art-image-alt">Featured Image Alt Text</label>
+          <input id="art-image-alt" type="text">
+        </div>
+        <div class="field">
+          <label for="art-image-caption">Image Caption</label>
+          <input id="art-image-caption" type="text">
+        </div>
+        <div class="field full">
+          <label for="art-body">Article Body * (Use <code>## Heading</code> on its own line for sections)</label>
+          <textarea id="art-body" rows="10" required></textarea>
+        </div>
+        <div class="field full">
+          <label for="art-sources">Source URLs (One per line: <code>Label | https://...</code>)</label>
+          <textarea id="art-sources" rows="3"></textarea>
+        </div>
+        <div class="field">
+          <label for="art-seo-title">SEO Title</label>
+          <input id="art-seo-title" type="text">
+        </div>
+        <div class="field">
+          <label for="art-seo-desc">SEO Description</label>
+          <input id="art-seo-desc" type="text">
+        </div>
+        <div class="field full">
+          <label for="art-keywords">Tier 1 SEO &amp; Long-Tail Keywords (comma-separated)</label>
+          <input id="art-keywords" type="text" placeholder="e.g., AI news USA, how to run open weight AI models locally for free">
+          <span class="muted">Target natural US, UK, Canada &amp; Australia informational or comparison queries (3–6 phrases).</span>
+        </div>
+        <div class="field full" style="flex-direction:row;gap:1.25rem;flex-wrap:wrap;align-items:center;">
+          <label style="display:flex;align-items:center;gap:0.4rem;"><input id="art-featured" type="checkbox"> Main Featured Story</label>
+          <label style="display:flex;align-items:center;gap:0.4rem;"><input id="art-pick" type="checkbox"> Editor&#39;s Pick</label>
+          <label style="display:flex;align-items:center;gap:0.4rem;"><input id="art-ticker" type="checkbox"> Dispatch Ticker</label>
+          <label style="display:flex;align-items:center;gap:0.4rem;"><input id="art-demo" type="checkbox"> Sample Demo Label</label>
+        </div>
+        <div class="field full" style="flex-direction:row;gap:0.75rem;flex-wrap:wrap;">
+          <button type="button" class="btn btn-success" id="save-publish-btn">Publish Article</button>
+          <button type="button" class="btn btn-secondary" id="save-draft-btn">Save as Unpublished Draft</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- TAB 3: Trending Topics Manager -->
+    <section id="tab-trends" class="panel-card" hidden>
+      <h2>Manage Trending Topics (U.S. Radar)</h2>
+      <p class="muted">Keep official external trend sources separated from editorial watchlist recommendations.</p>
+
+      <h3 style="margin-top:1.25rem;">1. Live External &amp; Government Trend Sources</h3>
+      <form id="trend-source-form" class="form-grid" onsubmit="return false;" style="margin-bottom:1rem;">
+        <div class="field"><label for="ts-topic">Topic / Feed Title *</label><input id="ts-topic" type="text"></div>
+        <div class="field"><label for="ts-source-name">Source Name *</label><input id="ts-source-name" type="text" placeholder="e.g., NIST.gov"></div>
+        <div class="field"><label for="ts-url">Official Source URL *</label><input id="ts-url" type="url" placeholder="https://..."></div>
+        <div class="field"><label for="ts-kind">Source Type</label><select id="ts-kind"><option value="Live External Feed">Live External Feed</option><option value="Government Source">Government Source</option><option value="Company Engineering Blog">Company Engineering Blog</option></select></div>
+        <div class="field"><label for="ts-cat">Category</label><input id="ts-cat" type="text" value="USA Trending"></div>
+        <div class="field"><label for="ts-note">Short Note</label><input id="ts-note" type="text"></div>
+        <div class="field full"><button type="button" class="btn btn-primary" id="add-trend-source-btn" style="align-self:flex-start;">Add Official Trend Source</button></div>
+      </form>
+      <div class="data-table-wrap" style="margin-bottom:2rem;">
+        <table class="data-table"><thead><tr><th>Source</th><th>Topic</th><th>Category</th><th>Action</th></tr></thead><tbody id="trend-sources-tbody"></tbody></table>
+      </div>
+
+      <h3>2. Editorial Watchlist Recommendations</h3>
+      <form id="trend-watch-form" class="form-grid" onsubmit="return false;" style="margin-bottom:1rem;">
+        <div class="field"><label for="tw-title">Watchlist Title *</label><input id="tw-title" type="text"></div>
+        <div class="field"><label for="tw-slug">Linked Article Slug *</label><input id="tw-slug" type="text"></div>
+        <div class="field"><label for="tw-cat">Category</label><input id="tw-cat" type="text" value="Technology"></div>
+        <div class="field"><label for="tw-summary">Summary *</label><input id="tw-summary" type="text"></div>
+        <div class="field full"><button type="button" class="btn btn-primary" id="add-trend-watch-btn" style="align-self:flex-start;">Add Editorial Watchlist Item</button></div>
+      </form>
+      <div class="data-table-wrap">
+        <table class="data-table"><thead><tr><th>Title</th><th>Category</th><th>Linked Slug</th><th>Action</th></tr></thead><tbody id="trend-watch-tbody"></tbody></table>
+      </div>
+    </section>
+
+    <!-- TAB 4: AI Tools Directory Manager -->
+    <section id="tab-tools" class="panel-card" hidden>
+      <h2>Manage Free AI Tools Directory</h2>
+      <form id="tool-form" class="form-grid" onsubmit="return false;" style="margin-bottom:1.25rem;">
+        <div class="field"><label for="tool-name">Tool Name *</label><input id="tool-name" type="text"></div>
+        <div class="field"><label for="tool-dev">Developer *</label><input id="tool-dev" type="text"></div>
+        <div class="field"><label for="tool-cat">Category *</label><input id="tool-cat" type="text" placeholder="e.g., Writing & Research"></div>
+        <div class="field"><label for="tool-mono">2-Letter Monogram</label><input id="tool-mono" type="text" maxlength="3" placeholder="AI"></div>
+        <div class="field"><label for="tool-url">Official Website URL *</label><input id="tool-url" type="url" placeholder="https://..."></div>
+        <div class="field"><label for="tool-pricing">Pricing Verification URL *</label><input id="tool-pricing" type="url" placeholder="https://..."></div>
+        <div class="field"><label for="tool-free">Free Plan Status *</label><input id="tool-free" type="text" value="Verified Free Tier"></div>
+        <div class="field"><label for="tool-usecase">Best Use Case *</label><input id="tool-usecase" type="text"></div>
+        <div class="field full"><label for="tool-free-details">Free Plan Details *</label><input id="tool-free-details" type="text"></div>
+        <div class="field full"><label for="tool-desc">Description *</label><textarea id="tool-desc" rows="2"></textarea></div>
+        <div class="field full" style="flex-direction:row;gap:0.65rem;">
+          <button type="button" class="btn btn-primary" id="save-tool-btn">Add / Update Tool</button>
+          <button type="button" class="btn btn-secondary" id="reset-tool-btn">Clear Tool Form</button>
+        </div>
+      </form>
+      <div class="data-table-wrap">
+        <table class="data-table"><thead><tr><th>Tool</th><th>Category</th><th>Free Plan</th><th>Actions</th></tr></thead><tbody id="admin-tools-tbody"></tbody></table>
+      </div>
+    </section>
+
+    <!-- TAB 5: Security & Hosting Status -->
+    <section id="tab-status" class="panel-card" hidden>
+      <h2>Security &amp; Persistence Status</h2>
+      <p id="persistence-status-text"></p>
+      <ul>
+        <li><strong>Server-Side Route Guard:</strong> Netlify Edge Function (<code>/admin/*</code> and <code>/data/drafts.json</code>) and local <code>server.ps1</code> enforce <code>302</code> redirects to <code>/admin/login.html</code> before HTML is served to unauthenticated visitors.</li>
+        <li><strong>API Authorization:</strong> Every <code>/api/admin/*</code> endpoint verifies a signed <code>HttpOnly; SameSite=Strict</code> HMAC-SHA256 session cookie server-side and returns <code>401</code> if absent or invalid.</li>
+        <li><strong>Zero Frontend Secrets:</strong> Passwords, hashes, session secrets, and GitHub tokens are stored strictly in server environment variables and never appear in HTML, JS, or JSON files.</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>

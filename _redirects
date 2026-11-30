@@ -1,0 +1,15 @@
+# US Trend Radar — Netlify Redirects & Function API Routes
+/api/auth/login       /.netlify/functions/auth-login       200
+/api/auth/logout      /.netlify/functions/auth-logout      200
+/api/auth/session     /.netlify/functions/auth-session     200
+/api/admin/content    /.netlify/functions/admin-content    200
+/api/admin/upload     /.netlify/functions/admin-upload     200
+
+# Admin clean entry path
+/admin                /admin/index.html                    200
+
+# Dynamic fallback for newly published articles
+/articles/*           /article.html                        200
+
+# Custom 404 page
+/*                    /404.html                            404

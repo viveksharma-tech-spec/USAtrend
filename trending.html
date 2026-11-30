@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>US Trending Radar — Live U.S. Tech &amp; Policy Sources | US Trend Radar</title>
+  <meta name="description" content="Verified U.S. trend sources including Google Trends USA, Google News US, NIST, FTC, NASA, and CHIPS.gov separated clearly from editorial watchlist topics.">
+  <meta name="keywords" content="trending in America today, Google Trends USA tech topics, US federal AI policy updates NIST FTC, CHIPS.gov semiconductor news, US tech watchlist">
+  <link rel="canonical" href="https://ustrend.netlify.app/trending.html">
+  <link rel="alternate" hreflang="en-US" href="https://ustrend.netlify.app/trending.html">
+  <link rel="alternate" hreflang="x-default" href="https://ustrend.netlify.app/trending.html">
+  <link rel="alternate" type="application/rss+xml" title="US Trend Radar RSS Feed" href="https://ustrend.netlify.app/feed.xml">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Trending Radar (USA) — US Trend Radar">
+  <meta property="og:description" content="Official U.S. trend feeds and primary institutional links separated clearly from editorial recommendations.">
+  <meta name="twitter:card" content="summary">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="trending" data-root=".">
+  <a class="skip-link" href="#main-content">Skip to Trending Radar</a>
+  <header id="site-header"></header>
+  <main id="main-content">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> <span>/</span> <span aria-current="page">Trending Radar</span></nav>
+      <div class="page-header-band">
+        <span class="kicker">United States Topic Monitor</span>
+        <h1 class="page-title">US Trending Radar</h1>
+        <p class="page-subtitle" id="radar-disclaimer">Direct links to public American trend dashboards and federal announcements, separated from our newsroom watchlist.</p>
+        <p class="radar-timestamp" id="radar-page-updated" style="margin-top:0.5rem;"></p>
+      </div>
+      <section class="section-block">
+        <div class="section-header"><h2 class="section-title">1. Live External &amp; Government Sources</h2></div>
+        <div class="grid-3" id="radar-official-list"></div>
+      </section>
+      <section class="section-block">
+        <div class="section-header"><h2 class="section-title">2. Editorial Recommendations &amp; Watchlist</h2></div>
+        <div class="grid-2" id="radar-editorial-list"></div>
+      </section>
+      <section class="section-block" style="border-bottom:0;" id="newsletter-mount"></section>
+    </div>
+  </main>
+  <footer class="site-footer" id="site-footer"></footer>
+  <script src="assets/js/data-bundle.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

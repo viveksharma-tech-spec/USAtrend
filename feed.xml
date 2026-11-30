@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>US Trend Radar</title>
+    <link>https://ustrend.netlify.app/</link>
+    <description>Discover What's Trending in America. Independent U.S. technology, artificial intelligence, startups, science, and verified free AI tools.</description>
+    <language>en-US</language>
+    <atom:link href="https://ustrend.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Why U.S. Grid Interconnection Queues Have Become AI&apos;s Tightest Bottleneck</title>
+      <link>https://ustrend.netlify.app/articles/us-data-centers-power-grid-constraint.html</link>
+      <guid isPermaLink="true">https://ustrend.netlify.app/articles/us-data-centers-power-grid-constraint.html</guid>
+      <pubDate>Sun, 29 Nov 2026 13:15:00 GMT</pubDate>
+      <category>AI &amp; Artificial Intelligence</category>
+      <description>Cloud operators can order chips and pour concrete in months, but connecting large computing campuses to American electric transmission lines often takes years.</description>
+    </item>
+    <item>
+      <title>Federal AI Evaluation Standards Shift Focus Toward Measurable Software Testing</title>
+      <link>https://ustrend.netlify.app/articles/federal-ai-evaluation-standards-software-testing.html</link>
+      <guid isPermaLink="true">https://ustrend.netlify.app/articles/federal-ai-evaluation-standards-software-testing.html</guid>
+      <pubDate>Sat, 28 Nov 2026 21:30:00 GMT</pubDate>
+      <category>USA Trending</category>
+      <description>Federal technical agencies and enterprise buyers are moving away from broad marketing claims toward repeatable benchmarks for accuracy, cybersecurity, and auditability.</description>
+    </item>
+    <item>
+      <title>Why Domestic Chip Packaging Matters as Much as Leading-Edge Silicon Fabs</title>
+      <link>https://ustrend.netlify.app/articles/us-semiconductor-packaging-supply-chain.html</link>
+      <guid isPermaLink="true">https://ustrend.netlify.app/articles/us-semiconductor-packaging-supply-chain.html</guid>
+      <pubDate>Sat, 28 Nov 2026 16:20:00 GMT</pubDate>
+      <category>Technology</category>
+      <description>Building wafer fabs in Arizona and Ohio solves only half the U.S. semiconductor puzzle unless testing, substrates, and advanced packaging expand alongside them.</description>
+    </item>
+    <item>
+      <title>American B2B Startups Quietly Pivot Back to Usage Pricing and Profitability</title>
+      <link>https://ustrend.netlify.app/articles/us-b2b-startups-usage-pricing-profitability.html</link>
+      <guid isPermaLink="true">https://ustrend.netlify.app/articles/us-b2b-startups-usage-pricing-profitability.html</guid>
+      <pubDate>Fri, 27 Nov 2026 19:00:00 GMT</pubDate>
+      <category>Business &amp; Startups</category>
+      <description>With enterprise CIOs auditing software overlap, early-stage U.S. founders are designing leaner teams and pricing tied directly to measurable outcomes.</description>
+    </item>
+    <item>
+      <title>Why Mid-Budget PC Studios Are Shaping This Year&apos;s Biggest U.S. Gaming Hits</title>
+      <link>https://ustrend.netlify.app/articles/mid-budget-pc-studios-us-gaming-momentum.html</link>
+      <guid isPermaLink="true">https://ustrend.netlify.app/articles/mid-budget-pc-studios-us-gaming-momentum.html</guid>
+      <pubDate>Fri, 27 Nov 2026 14:45:00 GMT</pubDate>
+      <category>Gaming</category>
+      <description>As mega-budget console projects stretch past five-year cycles, focused 20-to-60 person studios are capturing American PC players with crisp mechanics and steady updates.</description>
+    </item>
+    <item>
+      <title>Commercial Launch Cadence and NASA&apos;s Push for Routine Cislunar Logistics</title>
+      <link>https://ustrend.netlify.app/articles/commercial-launch-cadence-nasa-cislunar-logistics.html</link>
+      <guid isPermaLink="true">https://ustrend.netlify.app/articles/commercial-launch-cadence-nasa-cislunar-logistics.html</guid>
+      <pubDate>Thu, 26 Nov 2026 20:10:00 GMT</pubDate>
+      <category>Science</category>
+      <description>Higher orbital launch frequency from Florida and California is reshaping how American universities, weather agencies, and lunar contractors test hardware.</description>
+    </item>
+    <item>
+      <title>Why U.S. Streaming Services Are Returning to Multi-Brand Bundles and Ad Tiers</title>
+      <link>https://ustrend.netlify.app/articles/us-streaming-bundles-ad-tiers-economics.html</link>
+      <guid isPermaLink="true">https://ustrend.netlify.app/articles/us-streaming-bundles-ad-tiers-economics.html</guid>
+      <pubDate>Thu, 26 Nov 2026 15:00:00 GMT</pubDate>
+      <category>Entertainment</category>
+      <description>Facing household subscription fatigue, major American media groups are rediscovering cable-style bundles, live sports hooks, and ad-supported tiers.</description>
+    </item>
+    <item>
+      <title>How to Run Open-Weight AI Models Locally on a Personal Computer for Free</title>
+      <link>https://ustrend.netlify.app/articles/how-to-run-local-ai-models-private-workstation.html</link>
+      <guid isPermaLink="true">https://ustrend.netlify.app/articles/how-to-run-local-ai-models-private-workstation.html</guid>
+      <pubDate>Wed, 25 Nov 2026 18:30:00 GMT</pubDate>
+      <category>Free AI Tools</category>
+      <description>A practical, zero-subscription walkthrough of local AI runners like Ollama and LM Studio for drafting, code help, and private document summaries.</description>
+    </item>
+    <item>
+      <title>How to Audit Your Smartphone Privacy Settings in 10 Minutes</title>
+      <link>https://ustrend.netlify.app/articles/how-to-audit-smartphone-privacy-settings.html</link>
+      <guid isPermaLink="true">https://ustrend.netlify.app/articles/how-to-audit-smartphone-privacy-settings.html</guid>
+      <pubDate>Wed, 25 Nov 2026 14:15:00 GMT</pubDate>
+      <category>How-To Guides</category>
+      <description>A clear American consumer checklist covering location permissions, passkeys, ad tracking identifiers, and lock-screen notification exposure on iOS and Android.</description>
+    </item>
+    <item>
+      <title>Utility-Scale Battery Storage Surges Across Texas and the American Southwest</title>
+      <link>https://ustrend.netlify.app/articles/utility-scale-battery-storage-texas-southwest.html</link>
+      <guid isPermaLink="true">https://ustrend.netlify.app/articles/utility-scale-battery-storage-texas-southwest.html</guid>
+      <pubDate>Tue, 24 Nov 2026 17:00:00 GMT</pubDate>
+      <category>Science</category>
+      <description>Grid operators in ERCOT and California increasingly rely on multi-hour lithium-iron-phosphate battery parks to smooth evening demand peaks.</description>
+    </item>
+    <item>
+      <title>What American Readers Search Most During Major Tech Product Cycles</title>
+      <link>https://ustrend.netlify.app/articles/what-american-readers-search-major-tech-cycles.html</link>
+      <guid isPermaLink="true">https://ustrend.netlify.app/articles/what-american-readers-search-major-tech-cycles.html</guid>
+      <pubDate>Mon, 23 Nov 2026 19:20:00 GMT</pubDate>
+      <category>USA Trending</category>
+      <description>Behind seasonal hardware announcements and software updates, U.S. search behavior consistently spikes around practical repair, trade-in value, and compatibility.</description>
+    </item>
+    <item>
+      <title>Five Practical Ways to Verify Free AI Tools Before Sharing Work Documents</title>
+      <link>https://ustrend.netlify.app/articles/verify-free-ai-tools-before-sharing-documents.html</link>
+      <guid isPermaLink="true">https://ustrend.netlify.app/articles/verify-free-ai-tools-before-sharing-documents.html</guid>
+      <pubDate>Sun, 22 Nov 2026 16:00:00 GMT</pubDate>
+      <category>How-To Guides</category>
+      <description>Free online AI tools vary widely on training-data opt-outs, file retention, and usage caps. Here is a quick checklist before uploading sensitive files.</description>
+    </item>
+  </channel>
+</rss>

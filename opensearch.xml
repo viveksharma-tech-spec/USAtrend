@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
+  <ShortName>US Trend Radar</ShortName>
+  <Description>Search U.S. technology, artificial intelligence, startup, and free AI tools coverage on US Trend Radar.</Description>
+  <InputEncoding>UTF-8</InputEncoding>
+  <Url type="text/html" template="https://ustrend.netlify.app/search.html?q={searchTerms}"/>
+</OpenSearchDescription>
