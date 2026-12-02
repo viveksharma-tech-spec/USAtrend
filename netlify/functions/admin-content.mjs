@@ -136,7 +136,7 @@ async function syncDerivedBundleAndSitemap(origin, articlesData, trendsData, too
   await writeRepoText('assets/js/data-bundle.js', bundle, 'Update data-bundle.js via Admin Panel');
   await writeRepoText('sitemap.xml', buildSitemapXml(configData, articlesData.articles || []), 'Update sitemap.xml via Admin Panel');
 
-  const baseUrl = String(configData.siteUrl || 'https://ustrend.netlify.app').replace(/\/+$/, '');
+  const baseUrl = String(configData.siteUrl || 'https://usatrend.online').replace(/\/+$/, '');
   const published = (articlesData.articles || []).filter((a) => a.status !== 'draft' && a.status !== 'unpublished');
   const rssItems = published
     .map(

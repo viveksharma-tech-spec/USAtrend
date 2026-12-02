@@ -1,6 +1,6 @@
 # US Trend Radar — Full AI & Search Context
 
-> Discover What's Trending in America. Canonical URL: https://ustrend.netlify.app/
+> Discover What's Trending in America. Canonical URL: https://usatrend.online/
 
 ## Verified Free AI Tools Directory (14 Tools)
 Last verified: 2026-11-29T10:00:00-05:00
@@ -32,7 +32,7 @@ Free plan availability is listed only where a documented free tier or open-sourc
 ## Published Articles (12)
 
 ### Why U.S. Grid Interconnection Queues Have Become AI's Tightest Bottleneck
-- URL: https://ustrend.netlify.app/articles/us-data-centers-power-grid-constraint.html
+- URL: https://usatrend.online/articles/us-data-centers-power-grid-constraint.html
 - Category: AI & Artificial Intelligence
 - Author: Rachel Mercer | Published: 2026-11-29T08:15:00-05:00 | Sample Demo: True
 - Summary: Cloud operators can order chips and pour concrete in months, but connecting large computing campuses to American electric transmission lines often takes years.
@@ -43,7 +43,7 @@ Free plan availability is listed only where a documented free tier or open-sourc
   - [Lawrence Berkeley National Laboratory — Electricity Markets & Policy](https://emp.lbl.gov/)
 
 ### Federal AI Evaluation Standards Shift Focus Toward Measurable Software Testing
-- URL: https://ustrend.netlify.app/articles/federal-ai-evaluation-standards-software-testing.html
+- URL: https://usatrend.online/articles/federal-ai-evaluation-standards-software-testing.html
 - Category: USA Trending
 - Author: David Kowalski | Published: 2026-11-28T16:30:00-05:00 | Sample Demo: True
 - Summary: Federal technical agencies and enterprise buyers are moving away from broad marketing claims toward repeatable benchmarks for accuracy, cybersecurity, and auditability.
@@ -53,7 +53,7 @@ Free plan availability is listed only where a documented free tier or open-sourc
   - [CISA Cybersecurity & Infrastructure Security Agency](https://www.cisa.gov/)
 
 ### Why Domestic Chip Packaging Matters as Much as Leading-Edge Silicon Fabs
-- URL: https://ustrend.netlify.app/articles/us-semiconductor-packaging-supply-chain.html
+- URL: https://usatrend.online/articles/us-semiconductor-packaging-supply-chain.html
 - Category: Technology
 - Author: Hannah Cho | Published: 2026-11-28T11:20:00-05:00 | Sample Demo: True
 - Summary: Building wafer fabs in Arizona and Ohio solves only half the U.S. semiconductor puzzle unless testing, substrates, and advanced packaging expand alongside them.
@@ -63,7 +63,7 @@ Free plan availability is listed only where a documented free tier or open-sourc
   - [NIST National Advanced Packaging Manufacturing Program](https://www.nist.gov/chips/research-development-programs/national-advanced-packaging-manufacturing-program)
 
 ### American B2B Startups Quietly Pivot Back to Usage Pricing and Profitability
-- URL: https://ustrend.netlify.app/articles/us-b2b-startups-usage-pricing-profitability.html
+- URL: https://usatrend.online/articles/us-b2b-startups-usage-pricing-profitability.html
 - Category: Business & Startups
 - Author: Marcus Vance | Published: 2026-11-27T14:00:00-05:00 | Sample Demo: True
 - Summary: With enterprise CIOs auditing software overlap, early-stage U.S. founders are designing leaner teams and pricing tied directly to measurable outcomes.
@@ -73,7 +73,7 @@ Free plan availability is listed only where a documented free tier or open-sourc
   - [SEC EDGAR Company Filings](https://www.sec.gov/edgar/searchedgar/companysearch)
 
 ### Why Mid-Budget PC Studios Are Shaping This Year's Biggest U.S. Gaming Hits
-- URL: https://ustrend.netlify.app/articles/mid-budget-pc-studios-us-gaming-momentum.html
+- URL: https://usatrend.online/articles/mid-budget-pc-studios-us-gaming-momentum.html
 - Category: Gaming
 - Author: Jordan Alvarez | Published: 2026-11-27T09:45:00-05:00 | Sample Demo: True
 - Summary: As mega-budget console projects stretch past five-year cycles, focused 20-to-60 person studios are capturing American PC players with crisp mechanics and steady updates.
@@ -83,7 +83,7 @@ Free plan availability is listed only where a documented free tier or open-sourc
   - [Steamworks Documentation & Distribution](https://partner.steamgames.com/)
 
 ### Commercial Launch Cadence and NASA's Push for Routine Cislunar Logistics
-- URL: https://ustrend.netlify.app/articles/commercial-launch-cadence-nasa-cislunar-logistics.html
+- URL: https://usatrend.online/articles/commercial-launch-cadence-nasa-cislunar-logistics.html
 - Category: Science
 - Author: Dr. Elena Park | Published: 2026-11-26T15:10:00-05:00 | Sample Demo: True
 - Summary: Higher orbital launch frequency from Florida and California is reshaping how American universities, weather agencies, and lunar contractors test hardware.
@@ -93,7 +93,7 @@ Free plan availability is listed only where a documented free tier or open-sourc
   - [FAA Office of Commercial Space Transportation](https://www.faa.gov/space)
 
 ### Why U.S. Streaming Services Are Returning to Multi-Brand Bundles and Ad Tiers
-- URL: https://ustrend.netlify.app/articles/us-streaming-bundles-ad-tiers-economics.html
+- URL: https://usatrend.online/articles/us-streaming-bundles-ad-tiers-economics.html
 - Category: Entertainment
 - Author: Claire Bennett | Published: 2026-11-26T10:00:00-05:00 | Sample Demo: True
 - Summary: Facing household subscription fatigue, major American media groups are rediscovering cable-style bundles, live sports hooks, and ad-supported tiers.
@@ -103,7 +103,7 @@ Free plan availability is listed only where a documented free tier or open-sourc
   - [U.S. Copyright Office](https://www.copyright.gov/)
 
 ### How to Run Open-Weight AI Models Locally on a Personal Computer for Free
-- URL: https://ustrend.netlify.app/articles/how-to-run-local-ai-models-private-workstation.html
+- URL: https://usatrend.online/articles/how-to-run-local-ai-models-private-workstation.html
 - Category: Free AI Tools
 - Author: Samuel Ortiz | Published: 2026-11-25T13:30:00-05:00 | Sample Demo: True
 - Summary: A practical, zero-subscription walkthrough of local AI runners like Ollama and LM Studio for drafting, code help, and private document summaries.
@@ -114,7 +114,7 @@ Free plan availability is listed only where a documented free tier or open-sourc
   - [Hugging Face Open Models Hub](https://huggingface.co/models)
 
 ### How to Audit Your Smartphone Privacy Settings in 10 Minutes
-- URL: https://ustrend.netlify.app/articles/how-to-audit-smartphone-privacy-settings.html
+- URL: https://usatrend.online/articles/how-to-audit-smartphone-privacy-settings.html
 - Category: How-To Guides
 - Author: Nina Patel | Published: 2026-11-25T09:15:00-05:00 | Sample Demo: True
 - Summary: A clear American consumer checklist covering location permissions, passkeys, ad tracking identifiers, and lock-screen notification exposure on iOS and Android.
@@ -124,7 +124,7 @@ Free plan availability is listed only where a documented free tier or open-sourc
   - [CISA — Secure Our World Checklist](https://www.cisa.gov/secure-our-world)
 
 ### Utility-Scale Battery Storage Surges Across Texas and the American Southwest
-- URL: https://ustrend.netlify.app/articles/utility-scale-battery-storage-texas-southwest.html
+- URL: https://usatrend.online/articles/utility-scale-battery-storage-texas-southwest.html
 - Category: Science
 - Author: Rachel Mercer | Published: 2026-11-24T12:00:00-05:00 | Sample Demo: True
 - Summary: Grid operators in ERCOT and California increasingly rely on multi-hour lithium-iron-phosphate battery parks to smooth evening demand peaks.
@@ -134,7 +134,7 @@ Free plan availability is listed only where a documented free tier or open-sourc
   - [U.S. Department of Energy — Energy Storage](https://www.energy.gov/oe/energy-storage)
 
 ### What American Readers Search Most During Major Tech Product Cycles
-- URL: https://ustrend.netlify.app/articles/what-american-readers-search-major-tech-cycles.html
+- URL: https://usatrend.online/articles/what-american-readers-search-major-tech-cycles.html
 - Category: USA Trending
 - Author: David Kowalski | Published: 2026-11-23T14:20:00-05:00 | Sample Demo: True
 - Summary: Behind seasonal hardware announcements and software updates, U.S. search behavior consistently spikes around practical repair, trade-in value, and compatibility.
@@ -144,7 +144,7 @@ Free plan availability is listed only where a documented free tier or open-sourc
   - [FTC — Repair Restrictions & Consumer Rights](https://www.ftc.gov/news-events/topics/repair-restrictions)
 
 ### Five Practical Ways to Verify Free AI Tools Before Sharing Work Documents
-- URL: https://ustrend.netlify.app/articles/verify-free-ai-tools-before-sharing-documents.html
+- URL: https://usatrend.online/articles/verify-free-ai-tools-before-sharing-documents.html
 - Category: How-To Guides
 - Author: Samuel Ortiz | Published: 2026-11-22T11:00:00-05:00 | Sample Demo: True
 - Summary: Free online AI tools vary widely on training-data opt-outs, file retention, and usage caps. Here is a quick checklist before uploading sensitive files.

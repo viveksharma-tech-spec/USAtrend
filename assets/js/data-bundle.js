@@ -7,7 +7,7 @@ window.USTR_EMBEDDED_DATA = {
   "language": "en-US",
   "currency": "USD",
   "timezone": "America/New_York",
-  "siteUrl": "https://ustrend.netlify.app",
+  "siteUrl": "https://usatrend.online",
   "contactEmail": "editorial@ustrendradar.example",
   "advertisingEmail": "advertising@ustrendradar.example",
   "analyticsConnected": false,

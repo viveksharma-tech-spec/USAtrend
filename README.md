@@ -2,8 +2,8 @@
 
 > **Discover What's Trending in America.** — An independent, editorial-first U.S. news, artificial intelligence, technology, startups, science, and verified free AI tools publication built for fast static hosting on Netlify (`₹0/month`).
 
-- **Live Website:** https://ustrend.netlify.app/
-- **Private Admin Panel:** https://ustrend.netlify.app/admin
+- **Live Website:** https://usatrend.online/
+- **Private Admin Panel:** https://usatrend.online/admin
 - **GitHub Repository:** https://github.com/viveksharma-tech-spec/USAtrend
 - **Sister Regional Edition:** [TrendKhoj India](https://share.google/eRp1E9530IU6VaWJQ)
 - **Locale:** American English (`en-US`) • Currency: `USD ($)` • Timezone: `America/New_York` (ET)
@@ -73,7 +73,7 @@ USAtrend/
 
 ---
 
-## Deploying to Netlify (`https://ustrend.netlify.app/`)
+## Deploying to Netlify (`https://usatrend.online/`)
 
 1. **Connect Repository:** In Netlify, click **Add new site -> Import an existing project -> GitHub** and select `viveksharma-tech-spec/USAtrend`.
    - **Build command:** *(leave blank)*
@@ -107,4 +107,4 @@ USAtrend/
 ## Search & AI Discovery Post-Deploy Checklist
 
 1. Replace the `Sample Demo` starter articles via `/admin` with original reporting.
-2. Submit `https://ustrend.netlify.app/sitemap.xml` and `https://ustrend.netlify.app/feed.xml` to **Google Search Console** and **Bing Webmaster Tools**.
+2. Submit `https://usatrend.online/sitemap.xml` and `https://usatrend.online/feed.xml` to **Google Search Console** and **Bing Webmaster Tools**.

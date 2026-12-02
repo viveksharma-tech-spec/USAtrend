@@ -48,4 +48,4 @@ Disallow: /admin/
 Disallow: /saved.html
 Disallow: /data/drafts.json
 
-Sitemap: https://ustrend.netlify.app/sitemap.xml
+Sitemap: https://usatrend.online/sitemap.xml
