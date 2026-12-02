@@ -110,6 +110,7 @@ foreach ($cat in $config.categories) {
   <title>$(Escape-XmlAndHtml $catTitle)</title>
   <meta name="description" content="$(Escape-XmlAndHtml $catDesc)">
   <meta name="keywords" content="$(Escape-XmlAndHtml $catKwMeta)">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="canonical" href="$(Escape-XmlAndHtml $catUrl)">
   <link rel="alternate" hreflang="en-US" href="$(Escape-XmlAndHtml $catUrl)">
   <link rel="alternate" hreflang="x-default" href="$(Escape-XmlAndHtml $catUrl)">
@@ -248,6 +249,7 @@ foreach ($art in $publishedArticles) {
   <title>$(Escape-XmlAndHtml $seoTitle)</title>
   <meta name="description" content="$(Escape-XmlAndHtml $seoDesc)">
   <meta name="keywords" content="$(Escape-XmlAndHtml $artKwMeta)">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="canonical" href="$(Escape-XmlAndHtml $artUrl)">
   <link rel="alternate" hreflang="en-US" href="$(Escape-XmlAndHtml $artUrl)">
   <link rel="alternate" hreflang="x-default" href="$(Escape-XmlAndHtml $artUrl)">

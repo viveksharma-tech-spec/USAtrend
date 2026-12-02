@@ -6,6 +6,7 @@
   <title>US Trend Radar — U.S. Technology, AI News &amp; Free AI Tools Directory</title>
   <meta name="description" content="Independent U.S. technology news, enterprise artificial intelligence reporting, startup pricing trends, and verified free AI tools for readers across America, Canada, UK, and Australia.">
   <meta name="keywords" content="US technology news, AI news USA, trending in America, free AI tools directory, best free AI tools with verified free plans, enterprise AI infrastructure USA, US startup B2B SaaS pricing trends, how to run open weight AI models locally for free">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="canonical" href="https://usatrend.online/">
   <link rel="alternate" hreflang="en-US" href="https://usatrend.online/">
   <link rel="alternate" hreflang="x-default" href="https://usatrend.online/">
@@ -30,30 +31,50 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "NewsMediaOrganization",
-    "name": "US Trend Radar",
-    "url": "https://usatrend.online/",
-    "description": "Discover What's Trending in America. U.S.-focused technology, AI, business, science, and practical consumer guides.",
-    "inLanguage": "en-US",
-    "areaServed": ["US", "CA", "GB", "AU"],
-    "knowsAbout": [
-      "Artificial Intelligence Infrastructure",
-      "U.S. Technology Policy",
-      "Semiconductor Supply Chain",
-      "Free AI Tools",
-      "B2B SaaS Pricing",
-      "Consumer Cybersecurity & Smartphone Privacy",
-      "Commercial Spaceflight & Clean Grid Storage"
-    ],
-    "publishingPrinciples": "https://usatrend.online/about.html",
-    "sameAs": [
-      "https://share.google/eRp1E9530IU6VaWJQ"
-    ],
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": "https://usatrend.online/search.html?q={search_term_string}",
-      "query-input": "required name=search_term_string"
-    }
+    "@graph": [
+      {
+        "@type": "NewsMediaOrganization",
+        "@id": "https://usatrend.online/#organization",
+        "name": "US Trend Radar",
+        "url": "https://usatrend.online/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://usatrend.online/assets/images/favicon.svg"
+        },
+        "description": "Discover What's Trending in America. U.S.-focused technology, AI, business, science, and practical consumer guides.",
+        "inLanguage": "en-US",
+        "areaServed": ["US", "CA", "GB", "AU"],
+        "knowsAbout": [
+          "Artificial Intelligence Infrastructure",
+          "U.S. Technology Policy",
+          "Semiconductor Supply Chain",
+          "Free AI Tools",
+          "B2B SaaS Pricing",
+          "Consumer Cybersecurity & Smartphone Privacy",
+          "Commercial Spaceflight & Clean Grid Storage"
+        ],
+        "publishingPrinciples": "https://usatrend.online/about.html",
+        "sameAs": [
+          "https://share.google/eRp1E9530IU6VaWJQ"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://usatrend.online/#website",
+        "url": "https://usatrend.online/",
+        "name": "US Trend Radar",
+        "description": "Independent U.S. technology, artificial intelligence, startups, and Free AI Tools Directory.",
+        "inLanguage": "en-US",
+        "publisher": {
+          "@id": "https://usatrend.online/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://usatrend.online/search.html?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      }
+    ]
   }
   </script>
 </head>

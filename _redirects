@@ -1,3 +1,8 @@
+# Canonical domain & HTTPS enforcement
+https://www.usatrend.online/*   https://usatrend.online/:splat   301!
+http://www.usatrend.online/*    https://usatrend.online/:splat   301!
+http://usatrend.online/*        https://usatrend.online/:splat   301!
+
 # US Trend Radar — Netlify Redirects & Function API Routes
 /api/auth/login       /.netlify/functions/auth-login       200
 /api/auth/logout      /.netlify/functions/auth-logout      200
